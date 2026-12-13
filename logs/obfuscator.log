@@ -1,0 +1,257 @@
+2026-12-13 15:06:37.322 [Test worker] INFO  Main - Запуск обфускации, результат в /var/folders/mb/wnfcj4hx32j7y1b6rmf7np9r0000gn/T/junit-11080573671396423430
+2026-12-13 15:06:37.344 [Test worker] ERROR Main - Ошибка: Файл не найден: /var/folders/mb/wnfcj4hx32j7y1b6rmf7np9r0000gn/T/junit-11080573671396423430/Missing.java
+2026-12-13 15:06:37.344 [Test worker] DEBUG Main - Подробности
+ru.sut.obfuscator.ObfuscationException: Файл не найден: /var/folders/mb/wnfcj4hx32j7y1b6rmf7np9r0000gn/T/junit-11080573671396423430/Missing.java
+	at ru.sut.obfuscator.io.SourceFileCollector.collectOne(SourceFileCollector.java:55)
+	at ru.sut.obfuscator.io.SourceFileCollector.collect(SourceFileCollector.java:37)
+	at ru.sut.obfuscator.Obfuscator.run(Obfuscator.java:40)
+	at ru.sut.obfuscator.Main.obfuscate(Main.java:78)
+	at ru.sut.obfuscator.Main.run(Main.java:54)
+	at ru.sut.obfuscator.MainTest.missingFileReturnsFailure(MainTest.java:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:786)
+	at org.junit.platform.commons.support.ReflectionSupport.invokeMethod(ReflectionSupport.java:514)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:161)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:152)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:91)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:112)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:94)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:87)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$4(TestMethodTestDescriptor.java:221)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:217)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:159)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:70)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:161)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:152)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:140)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:149)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:148)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:105)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:165)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:152)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:140)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:149)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:148)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:105)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:165)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:152)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:140)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:149)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:148)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:105)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:230)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:204)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:172)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:101)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:64)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:150)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:63)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:109)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:91)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$1(InterceptingLauncher.java:39)
+	at org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25)
+	at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:38)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.gradle.api.internal.tasks.testing.junitplatform.JUnitPlatformTestClassProcessor$CollectAllTestClassesExecutor.processAllTestClasses(JUnitPlatformTestClassProcessor.java:124)
+	at org.gradle.api.internal.tasks.testing.junitplatform.JUnitPlatformTestClassProcessor$CollectAllTestClassesExecutor.access$000(JUnitPlatformTestClassProcessor.java:99)
+	at org.gradle.api.internal.tasks.testing.junitplatform.JUnitPlatformTestClassProcessor.stop(JUnitPlatformTestClassProcessor.java:94)
+	at org.gradle.api.internal.tasks.testing.SuiteTestClassProcessor.stop(SuiteTestClassProcessor.java:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.gradle.internal.dispatch.ReflectionDispatch.dispatch(ReflectionDispatch.java:36)
+	at org.gradle.internal.dispatch.ReflectionDispatch.dispatch(ReflectionDispatch.java:24)
+	at org.gradle.internal.dispatch.ContextClassLoaderDispatch.dispatch(ContextClassLoaderDispatch.java:33)
+	at org.gradle.internal.dispatch.ProxyDispatchAdapter$DispatchingInvocationHandler.invoke(ProxyDispatchAdapter.java:92)
+	at jdk.proxy1/jdk.proxy1.$Proxy4.stop(Unknown Source)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker$3.run(TestWorker.java:200)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.executeAndMaintainThreadName(TestWorker.java:132)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.execute(TestWorker.java:103)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.execute(TestWorker.java:63)
+	at org.gradle.process.internal.worker.child.ActionExecutionWorker.execute(ActionExecutionWorker.java:56)
+	at org.gradle.process.internal.worker.child.SystemApplicationClassLoaderWorker.call(SystemApplicationClassLoaderWorker.java:122)
+	at org.gradle.process.internal.worker.child.SystemApplicationClassLoaderWorker.call(SystemApplicationClassLoaderWorker.java:72)
+	at worker.org.gradle.process.internal.worker.GradleWorkerMain.run(GradleWorkerMain.java:69)
+	at worker.org.gradle.process.internal.worker.GradleWorkerMain.main(GradleWorkerMain.java:74)
+2026-12-13 15:06:37.351 [Test worker] INFO  Main - Запуск обфускации, результат в /var/folders/mb/wnfcj4hx32j7y1b6rmf7np9r0000gn/T/junit-9792368507659891950/out
+2026-12-13 15:06:37.351 [Test worker] INFO  SourceFileCollector - Найдено исходных файлов: 1
+2026-12-13 15:06:37.351 [Test worker] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/calculator/Calculator.java
+2026-12-13 15:06:37.414 [Test worker] DEBUG SymbolCollector - Метод run переопределяет библиотечный метод, имя сохранено
+2026-12-13 15:06:37.415 [Test worker] INFO  SymbolCollector - К переименованию: типов 1, методов 5, переменных 11
+2026-12-13 15:06:37.416 [Test worker] DEBUG SymbolCollector - Сохранены имена методов: [getClass, wait, readObjectNoData, readResolve, writeObject, valueOf, values, notifyAll, main, run, writeReplace, notify, readObject, hashCode, equals, name, clone, finalize, toString, ordinal]
+2026-12-13 15:06:37.416 [Test worker] DEBUG SymbolCollector - Сохранены имена переменных: [serialPersistentFields, serialVersionUID]
+2026-12-13 15:06:37.429 [Test worker] INFO  Obfuscator - Переименовано вхождений имён: 61
+2026-12-13 15:06:37.434 [Test worker] INFO  ObfuscatedFileWriter - Calculator.java -> IIIIII.java
+2026-12-13 15:06:37.434 [Test worker] INFO  Obfuscator - Таблица соответствия имён: /var/folders/mb/wnfcj4hx32j7y1b6rmf7np9r0000gn/T/junit-9792368507659891950/out/mapping.txt
+2026-12-13 15:06:37.435 [Test worker] INFO  Main - Готово: обработано файлов 1
+2026-12-13 15:06:37.436 [Test worker] INFO  Main - Использование: java -jar java-obfuscator.jar [параметры] <файл.java|каталог>...
+
+Параметры:
+  -o, --output <каталог>  каталог для обфусцированных файлов (по умолчанию: obfuscated)
+  -k, --keep-comments     не удалять комментарии
+  -h, --help              показать эту справку
+
+Пример: java -jar java-obfuscator.jar -o out src/Main.java src/Util.java
+2026-12-13 15:06:37.437 [Test worker] ERROR Main - Не указан ни один входной файл.
+2026-12-13 15:06:37.437 [Test worker] INFO  Main - Использование: java -jar java-obfuscator.jar [параметры] <файл.java|каталог>...
+
+Параметры:
+  -o, --output <каталог>  каталог для обфусцированных файлов (по умолчанию: obfuscated)
+  -k, --keep-comments     не удалять комментарии
+  -h, --help              показать эту справку
+
+Пример: java -jar java-obfuscator.jar -o out src/Main.java src/Util.java
+2026-12-13 15:06:37.443 [Test worker] INFO  SourceFileCollector - Найдено исходных файлов: 1
+2026-12-13 15:06:37.443 [Test worker] DEBUG SourceParser - Разбор файла /var/folders/mb/wnfcj4hx32j7y1b6rmf7np9r0000gn/T/junit-16129059363201262109/Broken.java
+2026-12-13 15:06:37.689 [Test worker] INFO  SourceFileCollector - Найдено исходных файлов: 1
+2026-12-13 15:06:37.690 [Test worker] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/calculator/Calculator.java
+2026-12-13 15:06:37.695 [Test worker] DEBUG SymbolCollector - Метод run переопределяет библиотечный метод, имя сохранено
+2026-12-13 15:06:37.695 [Test worker] INFO  SymbolCollector - К переименованию: типов 1, методов 5, переменных 11
+2026-12-13 15:06:37.695 [Test worker] DEBUG SymbolCollector - Сохранены имена методов: [getClass, wait, readObjectNoData, readResolve, writeObject, valueOf, values, notifyAll, main, run, writeReplace, notify, readObject, hashCode, equals, name, clone, finalize, toString, ordinal]
+2026-12-13 15:06:37.695 [Test worker] DEBUG SymbolCollector - Сохранены имена переменных: [serialPersistentFields, serialVersionUID]
+2026-12-13 15:06:37.698 [Test worker] INFO  Obfuscator - Переименовано вхождений имён: 61
+2026-12-13 15:06:37.699 [Test worker] INFO  ObfuscatedFileWriter - Calculator.java -> IIIIII.java
+2026-12-13 15:06:37.700 [Test worker] INFO  Obfuscator - Таблица соответствия имён: /var/folders/mb/wnfcj4hx32j7y1b6rmf7np9r0000gn/T/junit-7163275482691482234/out/mapping.txt
+2026-12-13 15:06:37.921 [Test worker] INFO  SourceFileCollector - Найдено исходных файлов: 7
+2026-12-13 15:06:37.922 [Test worker] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/library/src/library/Book.java
+2026-12-13 15:06:37.927 [Test worker] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/library/src/library/BookFilter.java
+2026-12-13 15:06:37.928 [Test worker] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/library/src/library/EBook.java
+2026-12-13 15:06:37.930 [Test worker] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/library/src/library/Genre.java
+2026-12-13 15:06:37.931 [Test worker] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/library/src/library/Library.java
+2026-12-13 15:06:37.937 [Test worker] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/library/src/library/LibraryException.java
+2026-12-13 15:06:37.937 [Test worker] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/library/src/library/Main.java
+2026-12-13 15:06:37.946 [Test worker] DEBUG SymbolCollector - Метод compareTo переопределяет библиотечный метод, имя сохранено
+2026-12-13 15:06:37.950 [Test worker] DEBUG SymbolCollector - Метод compare переопределяет библиотечный метод, имя сохранено
+2026-12-13 15:06:37.952 [Test worker] INFO  SymbolCollector - К переименованию: типов 8, методов 27, переменных 39
+2026-12-13 15:06:37.952 [Test worker] DEBUG SymbolCollector - Сохранены имена методов: [getClass, wait, readObjectNoData, compare, readResolve, writeObject, valueOf, values, notifyAll, main, compareTo, writeReplace, notify, readObject, hashCode, equals, name, clone, finalize, toString, ordinal]
+2026-12-13 15:06:37.952 [Test worker] DEBUG SymbolCollector - Сохранены имена переменных: [serialPersistentFields, serialVersionUID, POETRY, SCIENCE, NOVEL]
+2026-12-13 15:06:38.017 [Test worker] INFO  Obfuscator - Переименовано вхождений имён: 340
+2026-12-13 15:06:38.019 [Test worker] INFO  ObfuscatedFileWriter - Book.java -> library/IIIIII.java
+2026-12-13 15:06:38.019 [Test worker] INFO  ObfuscatedFileWriter - BookFilter.java -> library/lIIIII.java
+2026-12-13 15:06:38.020 [Test worker] INFO  ObfuscatedFileWriter - EBook.java -> library/IIIIIl.java
+2026-12-13 15:06:38.020 [Test worker] INFO  ObfuscatedFileWriter - Genre.java -> library/lIIIIl.java
+2026-12-13 15:06:38.021 [Test worker] INFO  ObfuscatedFileWriter - Library.java -> library/IIIII1.java
+2026-12-13 15:06:38.021 [Test worker] INFO  ObfuscatedFileWriter - LibraryException.java -> library/lIIII1.java
+2026-12-13 15:06:38.022 [Test worker] INFO  ObfuscatedFileWriter - Main.java -> library/IIIIlI.java
+2026-12-13 15:06:38.023 [Test worker] INFO  Obfuscator - Таблица соответствия имён: /var/folders/mb/wnfcj4hx32j7y1b6rmf7np9r0000gn/T/junit-15704431499504922059/out/mapping.txt
+2026-12-13 15:06:38.296 [Test worker] INFO  SourceFileCollector - Найдено исходных файлов: 6
+2026-12-13 15:06:38.296 [Test worker] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/shapes/src/shapes/AbstractShape.java
+2026-12-13 15:06:38.298 [Test worker] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/shapes/src/shapes/App.java
+2026-12-13 15:06:38.302 [Test worker] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/shapes/src/shapes/Circle.java
+2026-12-13 15:06:38.303 [Test worker] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/shapes/src/shapes/Rect.java
+2026-12-13 15:06:38.304 [Test worker] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/shapes/src/shapes/Shape.java
+2026-12-13 15:06:38.305 [Test worker] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/shapes/src/shapes/util/Geometry.java
+2026-12-13 15:06:38.308 [Test worker] DEBUG SymbolCollector - Метод run переопределяет библиотечный метод, имя сохранено
+2026-12-13 15:06:38.311 [Test worker] INFO  SymbolCollector - К переименованию: типов 8, методов 12, переменных 23
+2026-12-13 15:06:38.311 [Test worker] DEBUG SymbolCollector - Сохранены имена методов: [getClass, wait, readObjectNoData, readResolve, writeObject, valueOf, values, notifyAll, main, run, writeReplace, notify, readObject, hashCode, equals, name, clone, finalize, toString, value, key, ordinal]
+2026-12-13 15:06:38.311 [Test worker] DEBUG SymbolCollector - Сохранены имена переменных: [serialPersistentFields, serialVersionUID, value, key]
+2026-12-13 15:06:38.320 [Test worker] INFO  Obfuscator - Переименовано вхождений имён: 186
+2026-12-13 15:06:38.321 [Test worker] INFO  ObfuscatedFileWriter - AbstractShape.java -> shapes/IIIIII.java
+2026-12-13 15:06:38.322 [Test worker] INFO  ObfuscatedFileWriter - App.java -> shapes/lIIIII.java
+2026-12-13 15:06:38.322 [Test worker] INFO  ObfuscatedFileWriter - Circle.java -> shapes/IIIIIl.java
+2026-12-13 15:06:38.322 [Test worker] INFO  ObfuscatedFileWriter - Rect.java -> shapes/IIIIlI.java
+2026-12-13 15:06:38.323 [Test worker] INFO  ObfuscatedFileWriter - Shape.java -> shapes/lIIIlI.java
+2026-12-13 15:06:38.323 [Test worker] INFO  ObfuscatedFileWriter - Geometry.java -> shapes/util/IIIII1.java
+2026-12-13 15:06:38.324 [Test worker] INFO  Obfuscator - Таблица соответствия имён: /var/folders/mb/wnfcj4hx32j7y1b6rmf7np9r0000gn/T/junit-9705702391897652422/out/mapping.txt
+2026-12-13 15:10:52.533 [main] INFO  Main - Запуск обфускации, результат в /Users/tatyanak/Desktop/курсач/obfuscator/out-calc
+2026-12-13 15:10:52.560 [main] INFO  SourceFileCollector - Найдено исходных файлов: 1
+2026-12-13 15:10:52.560 [main] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/calculator/Calculator.java
+2026-12-13 15:10:52.629 [main] DEBUG SymbolCollector - Метод run переопределяет библиотечный метод, имя сохранено
+2026-12-13 15:10:52.630 [main] INFO  SymbolCollector - К переименованию: типов 1, методов 5, переменных 11
+2026-12-13 15:10:52.630 [main] DEBUG SymbolCollector - Сохранены имена методов: [getClass, readObjectNoData, wait, readResolve, writeObject, valueOf, notifyAll, values, main, run, writeReplace, notify, readObject, hashCode, equals, clone, name, finalize, toString, ordinal]
+2026-12-13 15:10:52.630 [main] DEBUG SymbolCollector - Сохранены имена переменных: [serialPersistentFields, serialVersionUID]
+2026-12-13 15:10:52.646 [main] INFO  Obfuscator - Переименовано вхождений имён: 61
+2026-12-13 15:10:52.653 [main] INFO  ObfuscatedFileWriter - Calculator.java -> IIIIII.java
+2026-12-13 15:10:52.654 [main] INFO  Obfuscator - Таблица соответствия имён: /Users/tatyanak/Desktop/курсач/obfuscator/out-calc/mapping.txt
+2026-12-13 15:10:52.654 [main] INFO  Main - Готово: обработано файлов 1
+2026-12-13 15:17:55.804 [main] INFO  Main - Запуск обфускации, результат в /Users/tatyanak/Desktop/курсач/obfuscator/out
+2026-12-13 15:17:55.832 [main] INFO  SourceFileCollector - Найдено исходных файлов: 7
+2026-12-13 15:17:55.833 [main] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/library/src/library/Book.java
+2026-12-13 15:17:55.880 [main] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/library/src/library/BookFilter.java
+2026-12-13 15:17:55.882 [main] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/library/src/library/EBook.java
+2026-12-13 15:17:55.884 [main] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/library/src/library/Genre.java
+2026-12-13 15:17:55.886 [main] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/library/src/library/Library.java
+2026-12-13 15:17:55.894 [main] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/library/src/library/LibraryException.java
+2026-12-13 15:17:55.895 [main] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/examples/library/src/library/Main.java
+2026-12-13 15:17:55.917 [main] DEBUG SymbolCollector - Метод compareTo переопределяет библиотечный метод, имя сохранено
+2026-12-13 15:17:55.935 [main] DEBUG SymbolCollector - Метод compare переопределяет библиотечный метод, имя сохранено
+2026-12-13 15:17:55.936 [main] INFO  SymbolCollector - К переименованию: типов 8, методов 27, переменных 39
+2026-12-13 15:17:55.936 [main] DEBUG SymbolCollector - Сохранены имена методов: [getClass, wait, readObjectNoData, compare, readResolve, valueOf, writeObject, notifyAll, values, main, compareTo, writeReplace, notify, readObject, hashCode, equals, name, clone, toString, finalize, ordinal]
+2026-12-13 15:17:55.936 [main] DEBUG SymbolCollector - Сохранены имена переменных: [serialPersistentFields, serialVersionUID, POETRY, SCIENCE, NOVEL]
+2026-12-13 15:17:55.998 [main] INFO  Obfuscator - Переименовано вхождений имён: 340
+2026-12-13 15:17:56.002 [main] INFO  ObfuscatedFileWriter - Book.java -> library/IIIIII.java
+2026-12-13 15:17:56.002 [main] INFO  ObfuscatedFileWriter - BookFilter.java -> library/lIIIII.java
+2026-12-13 15:17:56.002 [main] INFO  ObfuscatedFileWriter - EBook.java -> library/IIIIIl.java
+2026-12-13 15:17:56.003 [main] INFO  ObfuscatedFileWriter - Genre.java -> library/lIIIIl.java
+2026-12-13 15:17:56.005 [main] INFO  ObfuscatedFileWriter - Library.java -> library/IIIII1.java
+2026-12-13 15:17:56.005 [main] INFO  ObfuscatedFileWriter - LibraryException.java -> library/lIIII1.java
+2026-12-13 15:17:56.007 [main] INFO  ObfuscatedFileWriter - Main.java -> library/IIIIlI.java
+2026-12-13 15:17:56.008 [main] INFO  Obfuscator - Таблица соответствия имён: /Users/tatyanak/Desktop/курсач/obfuscator/out/mapping.txt
+2026-12-13 15:17:56.008 [main] INFO  Main - Готово: обработано файлов 7
+2026-12-13 15:24:23.386 [main] ERROR Main - Не указан ни один входной файл.
+2026-12-13 15:24:23.387 [main] INFO  Main - Использование: java -jar java-obfuscator.jar [параметры] <файл.java|каталог>...
+
+Параметры:
+  -o, --output <каталог>  каталог для обфусцированных файлов (по умолчанию: obfuscated)
+  -k, --keep-comments     не удалять комментарии
+  -h, --help              показать эту справку
+
+Пример: java -jar java-obfuscator.jar -o out src/Main.java src/Util.java
+2026-12-13 15:24:53.807 [main] ERROR Main - Не указан ни один входной файл.
+2026-12-13 15:24:53.808 [main] INFO  Main - Использование: java -jar java-obfuscator.jar [параметры] <файл.java|каталог>...
+
+Параметры:
+  -o, --output <каталог>  каталог для обфусцированных файлов (по умолчанию: obfuscated)
+  -k, --keep-comments     не удалять комментарии
+  -h, --help              показать эту справку
+
+Пример: java -jar java-obfuscator.jar -o out src/Main.java src/Util.java
+2026-12-13 15:25:41.699 [main] INFO  Main - Запуск обфускации, результат в /Users/tatyanak/Desktop/курсач/obfuscator/obfuscated
+2026-12-13 15:25:41.725 [main] ERROR Main - Ошибка: Файл не найден: /Users/tatyanak/Desktop/курсач/obfuscator/nofile.java
+2026-12-13 15:25:41.726 [main] DEBUG Main - Подробности
+ru.sut.obfuscator.ObfuscationException: Файл не найден: /Users/tatyanak/Desktop/курсач/obfuscator/nofile.java
+	at ru.sut.obfuscator.io.SourceFileCollector.collectOne(SourceFileCollector.java:55)
+	at ru.sut.obfuscator.io.SourceFileCollector.collect(SourceFileCollector.java:37)
+	at ru.sut.obfuscator.Obfuscator.run(Obfuscator.java:40)
+	at ru.sut.obfuscator.Main.obfuscate(Main.java:78)
+	at ru.sut.obfuscator.Main.run(Main.java:54)
+	at ru.sut.obfuscator.Main.main(Main.java:38)
+2026-12-13 15:25:48.182 [main] INFO  Main - Запуск обфускации, результат в /Users/tatyanak/Desktop/курсач/obfuscator/out4
+2026-12-13 15:25:48.208 [main] INFO  SourceFileCollector - Найдено исходных файлов: 1
+2026-12-13 15:25:48.208 [main] DEBUG SourceParser - Разбор файла /Users/tatyanak/Desktop/курсач/obfuscator/Broken.java
+2026-12-13 15:25:48.238 [main] ERROR Main - Ошибка: Синтаксическая ошибка в файле /Users/tatyanak/Desktop/курсач/obfuscator/Broken.java
+  (line 1,col 29) Parse error. Found "}", expected one of  ")" "@" "_" "abstract" "assert" "boolean" "byte" "char" "default" "double" "enum" "exports" "final" "float" "int" "long" "module" "native" "non-sealed" "open" "opens" "permits" "private" "protected" "provides" "public" "record" "requires" "sealed" "short" "static" "strictfp" "synchronized" "to" "transient" "transitive" "uses" "volatile" "when" "with" "yield" <IDENTIFIER>
+2026-12-13 15:25:48.238 [main] DEBUG Main - Подробности
+ru.sut.obfuscator.ObfuscationException: Синтаксическая ошибка в файле /Users/tatyanak/Desktop/курсач/obfuscator/Broken.java
+  (line 1,col 29) Parse error. Found "}", expected one of  ")" "@" "_" "abstract" "assert" "boolean" "byte" "char" "default" "double" "enum" "exports" "final" "float" "int" "long" "module" "native" "non-sealed" "open" "opens" "permits" "private" "protected" "provides" "public" "record" "requires" "sealed" "short" "static" "strictfp" "synchronized" "to" "transient" "transitive" "uses" "volatile" "when" "with" "yield" <IDENTIFIER>
+	at ru.sut.obfuscator.parsing.SourceParser.syntaxError(SourceParser.java:91)
+	at ru.sut.obfuscator.parsing.SourceParser.lambda$parseFile$1(SourceParser.java:75)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at ru.sut.obfuscator.parsing.SourceParser.parseFile(SourceParser.java:75)
+	at ru.sut.obfuscator.parsing.SourceParser.parse(SourceParser.java:52)
+	at ru.sut.obfuscator.Obfuscator.run(Obfuscator.java:41)
+	at ru.sut.obfuscator.Main.obfuscate(Main.java:78)
+	at ru.sut.obfuscator.Main.run(Main.java:54)
+	at ru.sut.obfuscator.Main.main(Main.java:38)
