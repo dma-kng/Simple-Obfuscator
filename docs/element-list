@@ -1,0 +1,7 @@
+ru.sut.obfuscator
+ru.sut.obfuscator.analysis
+ru.sut.obfuscator.cli
+ru.sut.obfuscator.io
+ru.sut.obfuscator.naming
+ru.sut.obfuscator.parsing
+ru.sut.obfuscator.rename
